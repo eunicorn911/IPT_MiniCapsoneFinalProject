@@ -1,0 +1,37 @@
+<svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a3a1a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2d4a2d;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg3)"/>
+  
+  <!-- Gift box -->
+  <rect x="150" y="100" width="300" height="200" fill="#c41e3a" rx="8"/>
+  <rect x="155" y="105" width="290" height="190" fill="#e63946" rx="6"/>
+  
+  <!-- Ribbon vertical -->
+  <rect x="280" y="80" width="40" height="280" fill="#ffd60a"/>
+  
+  <!-- Ribbon horizontal -->
+  <rect x="100" y="190" width="400" height="40" fill="#ffd60a"/>
+  
+  <!-- Bow on top -->
+  <circle cx="280" cy="80" r="25" fill="#ffd60a"/>
+  <circle cx="320" cy="80" r="25" fill="#ffd60a"/>
+  <circle cx="300" cy="90" r="15" fill="#ffd60a"/>
+  
+  <!-- Gift tag -->
+  <rect x="420" y="150" width="120" height="80" fill="#f5f0e8" rx="4"/>
+  <circle cx="435" cy="145" r="8" fill="#f5f0e8"/>
+  
+  <!-- Decorative elements -->
+  <circle cx="200" cy="150" r="12" fill="#8fbc8f" opacity="0.6"/>
+  <circle cx="400" cy="180" r="10" fill="#8fbc8f" opacity="0.5"/>
+  <circle cx="250" cy="280" r="11" fill="#8fbc8f" opacity="0.5"/>
+  
+  <!-- Text -->
+  <text x="300" y="340" font-size="48" font-weight="bold" text-anchor="middle" fill="#f5f0e8" font-family="Playfair Display, serif">Gift Sets</text>
+</svg>

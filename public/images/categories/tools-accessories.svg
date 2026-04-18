@@ -1,0 +1,33 @@
+<svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a3a1a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2d4a2d;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg2)"/>
+  
+  <!-- Bamboo whisk handle -->
+  <rect x="280" y="80" width="40" height="140" fill="#c19a6b" rx="20"/>
+  
+  <!-- Whisk head (circular bristles) -->
+  <circle cx="300" cy="200" r="70" fill="none" stroke="#d4af37" stroke-width="3"/>
+  <circle cx="300" cy="200" r="60" fill="none" stroke="#d4af37" stroke-width="2"/>
+  <circle cx="300" cy="200" r="50" fill="none" stroke="#d4af37" stroke-width="2"/>
+  
+  <!-- Bristles -->
+  <path d="M 250 200 Q 240 180 235 160" stroke="#d4af37" stroke-width="2" fill="none"/>
+  <path d="M 280 140 Q 270 125 260 110" stroke="#d4af37" stroke-width="2" fill="none"/>
+  <path d="M 320 135 Q 330 120 340 105" stroke="#d4af37" stroke-width="2" fill="none"/>
+  <path d="M 350 200 Q 360 180 365 160" stroke="#d4af37" stroke-width="2" fill="none"/>
+  <path d="M 320 260 Q 330 275 340 290" stroke="#d4af37" stroke-width="2" fill="none"/>
+  <path d="M 280 260 Q 270 275 260 290" stroke="#d4af37" stroke-width="2" fill="none"/>
+  
+  <!-- Ceramic cup -->
+  <rect x="200" y="280" width="200" height="80" fill="#8b7355" rx="4"/>
+  <ellipse cx="300" cy="280" rx="100" ry="15" fill="#a89968"/>
+  
+  <!-- Text -->
+  <text x="300" y="360" font-size="42" font-weight="bold" text-anchor="middle" fill="#f5f0e8" font-family="Playfair Display, serif">Tools & Accessories</text>
+</svg>

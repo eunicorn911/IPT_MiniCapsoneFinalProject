@@ -1,0 +1,103 @@
+/* Print-specific styles for Reports PDF Export */
+@media print {
+    /* Hide admin navigation and controls */
+    aside,
+    .flex.justify-end.mb-6 button,
+    button {
+        display: none !important;
+    }
+    
+    /* Main content adjustments */
+    main {
+        padding: 20px !important;
+        max-width: 100% !important;
+    }
+    
+    /* Ensure all content is visible */
+    .grid {
+        display: block !important;
+    }
+    
+    .grid > div {
+        margin-bottom: 20px !important;
+        page-break-inside: avoid;
+    }
+    
+    /* Text styling */
+    h1, h2, h3 {
+        color: #000 !important;
+        page-break-after: avoid;
+    }
+    
+    /* Chart containers */
+    .space-y-2 > div,
+    .space-y-3 > div {
+        page-break-inside: avoid;
+    }
+    
+    /* Overview stats */
+    .md\\:grid-cols-4 {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 10px !important;
+        margin-bottom: 20px !important;
+    }
+    
+    /* Ensure background colors are visible in print */
+    div[style*="background"] {
+        border: 1px solid #ccc !important;
+        background: white !important;
+    }
+    
+    /* Text colors for print */
+    [style*="color: #f5f0e8"] {
+        color: #000 !important;
+    }
+    
+    [style*="color: #9aaa90"] {
+        color: #666 !important;
+    }
+    
+    [style*="color: #8fbc8f"] {
+        color: #2d5a2d !important;
+    }
+    
+    [style*="color: #7ab8d4"] {
+        color: #1a4a6a !important;
+    }
+    
+    [style*="color: #b8a4d4"] {
+        color: #5a4a7a !important;
+    }
+    
+    [style*="color: #e09a54"] {
+        color: #a66014 !important;
+    }
+    
+    [style*="color: #e07070"] {
+        color: #a03030 !important;
+    }
+    
+    /* Page breaks */
+    .mb-8 {
+        page-break-inside: avoid;
+    }
+    
+    /* Header */
+    h1 {
+        text-align: center !important;
+        margin-bottom: 30px !important;
+    }
+    
+    /* Footer */
+    body::after {
+        content: "Just Matcha - Reports & Analytics - " attr(data-date);
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        text-align: center;
+        font-size: 10px;
+        color: #666;
+    }
+}
